@@ -168,6 +168,8 @@ Init::
 	call InitSound
 	call MaxVolume
 	ld de, MUSIC_NATIONAL_PARK  ; or whichever song
+	ld hl, wOptions
+	set STEREO, [hl]
 	call PlayMusic
 	.loop
 	    call DelayFrame
