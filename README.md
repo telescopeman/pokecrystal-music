@@ -13,6 +13,7 @@ It builds the following ROMs:
 
 To set up the repository, see [INSTALL.md](INSTALL.md).
 
+This fork mods the game so it just plays a single song, for ease of recording accurately edited music.
 
 ## See also
 
