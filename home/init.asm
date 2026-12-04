@@ -165,7 +165,13 @@ Init::
 	call InitSound
 	xor a
 	ld [wMapMusic], a
-	jp GameInit
+	call InitSound
+	call MaxVolume
+	ld de, MUSIC_NATIONAL_PARK  ; or whichever song
+	call PlayMusic
+	.loop
+	    call DelayFrame
+	    jr .loop
 
 ClearVRAM::
 ; Wipe VRAM banks 0 and 1
